@@ -9,6 +9,8 @@ Steps:
 * build in a copr: https://github.com/tpokorra/mono-epel
 * add mono macros to epel-rpm-macros
 * build Mono 4.2 stable from Rawhide for Epel7
+* add new packages for Epel: nunit which replaces mono-nunit, which is required to build gdata-sharp and libappindicator (and probably others)
+    F23 srpm builds fine on Epel7
 * build other packages that are in Epel that require mono-core (moezroy maintains most of them for Epel7):
  * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-zeroconf/ 
     F23 srpm builds fine on Epel7
@@ -28,17 +30,19 @@ Steps:
     F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp-beans/
     F23 srpm builds fine on Epel7
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
+    F23 srpm builds fine on Epel7
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/libappindicator/ (ohaessler)
+    F23 srpm builds fine on Epel7 (requires nunit)
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/pinta/
+    F23 srpm builds fine on Epel7
 
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
     TODO: F23 sprm requires libgnomeprintui22-devel which does not exist
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
     TODO: requires mono-nunit, but I still need to create that package for Epel7
 
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
- * https://admin.fedoraproject.org/pkgdb/package/rpms/libappindicator/ (ohaessler)
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
- * https://admin.fedoraproject.org/pkgdb/package/rpms/pinta/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/libyui-bindings/ (besser82)
  * https://admin.fedoraproject.org/pkgdb/package/rpms/banshee/
-* add new packages for Epel: nunit
