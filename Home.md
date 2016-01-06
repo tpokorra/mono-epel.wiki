@@ -28,8 +28,12 @@ Steps:
     F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp-beans/
     F23 srpm builds fine on Epel7
+
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
+    TODO: F23 sprm requires libgnomeprintui22-devel which does not exist
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
+    TODO: requires mono-nunit, but I still need to create that package for Epel7
+
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/libappindicator/ (ohaessler)
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
