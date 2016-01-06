@@ -10,18 +10,26 @@ Steps:
 * add mono macros to epel-rpm-macros
 * build Mono 4.2 stable from Rawhide for Epel7
 * build other packages that are in Epel that require mono-core (moezroy maintains most of them for Epel7):
- * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-zeroconf/ (F23 srpm builds fine on Epel7)
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp2/ (F23 srpm builds fine on Epel7)
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp3/ (elsupergomez) (F23 srpm builds fine on Epel7)
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-zeroconf/ 
+    F23 srpm builds fine on Epel7
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp2/ 
+    F23 srpm builds fine on Epel7
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp3/ (elsupergomez)
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-addins/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gio-sharp/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gkeyfile-sharp/
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/libgpod/
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/dbus-sharp/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp-beans/
- * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
+    F23 srpm builds fine on Epel7
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/libappindicator/ (ohaessler)
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
