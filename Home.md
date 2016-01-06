@@ -25,7 +25,7 @@ Steps:
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gkeyfile-sharp/
     F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/libgpod/
-    F23 srpm builds fine on Epel7
+    F23 srpm needs adjustment to build with Mono
  * https://admin.fedoraproject.org/pkgdb/package/rpms/dbus-sharp/
     F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/dbus-sharp-glib/
@@ -46,6 +46,7 @@ Steps:
     needed some modifications for the F23 srpm. actually it is a FTBFS in F23: https://bugzilla.redhat.com/show_bug.cgi?id=1296105
  * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
     F23 srpm builds fine on Epel7
-
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/banshee/
+    F23 srpm needs adjustment for gnome-desktop3-devel
