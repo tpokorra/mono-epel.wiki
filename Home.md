@@ -10,6 +10,7 @@ Steps:
 * add mono macros to epel-rpm-macros
 * build Mono 4.2 stable from Rawhide for Epel7
 * build other packages that are in Epel that require mono-core (moezroy maintains most of them for Epel7):
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-zeroconf/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/banshee/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/dbus-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
@@ -27,4 +28,5 @@ Steps:
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/pinta/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/libyui-bindings/ (besser82)
 * add new packages for Epel: nunit
