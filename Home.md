@@ -41,7 +41,7 @@ Steps:
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
     needed some modifications for the F23 srpm. actually it is a FTBFS in F23: https://bugzilla.redhat.com/show_bug.cgi?id=1296095
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
-    TODO: F23 sprm requires libgnomeprintui22-devel which does not exist. libgnomeprintui22 has been retired
+    needed some modifications for the F23 srpm. actually it is a FTBFS in F23: https://bugzilla.redhat.com/show_bug.cgi?id=1296105
 
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
  * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
