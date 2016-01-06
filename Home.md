@@ -9,5 +9,22 @@ Steps:
 * build in a copr: https://github.com/tpokorra/mono-epel
 * add mono macros to epel-rpm-macros
 * build Mono 4.2 stable from Rawhide for Epel7
-* build other packages that are in Epel that require mono-core: banshee, dbus-sharp, gdata-sharp, gio-sharp, gkeyfile-sharp, gnome-sharp, gtk-sharp-beans, gtk-sharp2, gtk-sharp3, gudev-sharp, libappindicator-sharp, libgpod-sharp, mono-addins, monodoc, notify-sharp, pinta, taglib-sharp
+* build other packages that are in Epel that require mono-core (moezroy maintains most of them for Epel7):
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/banshee/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/dbus-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gio-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gkeyfile-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp-beans/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp2/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gtk-sharp3/ (elsupergomez)
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/gudev-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/libappindicator/ (ohaessler)
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/libgpod/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/mono-addins/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/pinta/
+ * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
 * add new packages for Epel: nunit
