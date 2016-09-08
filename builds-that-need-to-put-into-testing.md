@@ -8,7 +8,7 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * gtk-sharp2-2.12.26-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=281
 * gtk-sharp3 TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
 * mono-addins-1.1-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=5604
-* gio-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10996
-* gkeyfile-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
+* gio-sharp-0.3-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10996
+* gkeyfile-sharp-0.1-19.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
 * libgpod TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=771
 * dbus-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=383
