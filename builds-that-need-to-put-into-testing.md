@@ -11,3 +11,4 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * gio-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10996
 * gkeyfile-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
 * libgpod TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=771
+* dbus-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=383
