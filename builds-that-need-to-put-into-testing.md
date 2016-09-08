@@ -5,3 +5,5 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * nunit-3.4.1-2.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=20665
 * nunit2-2.6.4-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=22986 
 * mono-zeroconf TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=5597
+* gtk-sharp2 TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=281
+* gtk-sharp3 TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
