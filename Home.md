@@ -43,7 +43,7 @@ Steps:
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gdata-sharp/
     needed some modifications for the F23 srpm. actually it is a FTBFS in F23: https://bugzilla.redhat.com/show_bug.cgi?id=1296095
  * https://admin.fedoraproject.org/pkgdb/package/rpms/gnome-sharp/
-    needed some modifications for the F23 srpm. actually it is a FTBFS in F23: https://bugzilla.redhat.com/show_bug.cgi?id=1296105
+    F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/taglib-sharp/
     F23 srpm builds fine on Epel7
  * https://admin.fedoraproject.org/pkgdb/package/rpms/notify-sharp/
