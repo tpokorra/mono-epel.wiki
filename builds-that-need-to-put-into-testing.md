@@ -16,7 +16,7 @@ see also http://koji.fedoraproject.org/koji/builds?inherited=0&tagID=370&order=-
 * dbus-sharp-glib-0.5.0-13.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=12850
 * gtk-sharp-beans-2.14.0-17.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=11004
 * gudev-sharp-0.1-18.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10998
-* libappindicator TODO (ohaessler) http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
+* libappindicator-12.10.0-11.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
 * pinta-1.6-5.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=11304
 * libyui-bindings TODO (besser82) http://koji.fedoraproject.org/koji/packageinfo?packageID=16198
 * gnome-sharp-2.24.2-12.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=436
