@@ -6,7 +6,7 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * nunit2-2.6.4-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=22986 
 * mono-zeroconf-0.9.0-16.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=5597
 * gtk-sharp2-2.12.26-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=281
-* gtk-sharp3 TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
+* gtk-sharp3 TODO (elsupergomez) http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
 * mono-addins-1.1-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=5604
 * gio-sharp-0.3-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10996
 * gkeyfile-sharp-0.1-19.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
@@ -15,4 +15,6 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * dbus-sharp-glib TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=12850
 * gtk-sharp-beans TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=11004
 * gudev-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10998
-* libappindicator TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
+* libappindicator TODO (ohaessler) http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
+* pinta TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=11304
+* libyui-bindings TODO (besser82) http://koji.fedoraproject.org/koji/packageinfo?packageID=16198
