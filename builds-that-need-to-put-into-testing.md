@@ -7,7 +7,7 @@ see also http://koji.fedoraproject.org/koji/builds?inherited=0&tagID=370&order=-
 * nunit2-2.6.4-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=22986 
 * mono-zeroconf-0.9.0-16.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=5597
 * gtk-sharp2-2.12.26-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=281
-* gtk-sharp3 TODO (elsupergomez) http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
+* gtk-sharp3-2.99.3-16.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=20372
 * mono-addins-1.1-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=5604
 * gio-sharp-0.3-14.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10996
 * gkeyfile-sharp-0.1-19.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
