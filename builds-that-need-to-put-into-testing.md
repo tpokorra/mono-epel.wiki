@@ -20,6 +20,6 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * libyui-bindings TODO (besser82) http://koji.fedoraproject.org/koji/packageinfo?packageID=16198
 * gnome-sharp-2.24.2-12.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=436
 * gdata-sharp-1.4.0.2-18.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=9313
-* taglib-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=6064
-* notify-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=6940
+* taglib-sharp-2.1.0.0-3.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=6064
+* notify-sharp-0.4.0-0.26.20100411svn.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=6940
 * banshee TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=1368
