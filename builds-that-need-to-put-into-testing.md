@@ -12,3 +12,6 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * gkeyfile-sharp-0.1-19.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=10997
 * libgpod-0.8.3-8.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=771
 * dbus-sharp-0.7.0-15.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=383
+* dbus-sharp-glib TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=12850
+* gtk-sharp-beans TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=11004
+* gudev-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10998
