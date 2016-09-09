@@ -18,8 +18,8 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * libappindicator TODO (ohaessler) http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
 * pinta-1.6-5.el7 http://koji.fedoraproject.org/koji/packageinfo?packageID=11304
 * libyui-bindings TODO (besser82) http://koji.fedoraproject.org/koji/packageinfo?packageID=16198
-* gdata-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=9313
 * gnome-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=436
+* gdata-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=9313
 * taglib-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=6064
 * notify-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=6940
 * banshee TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=1368
