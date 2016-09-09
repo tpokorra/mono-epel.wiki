@@ -15,3 +15,4 @@ see https://fedoraproject.org/wiki/Package_update_HOWTO#multi
 * dbus-sharp-glib TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=12850
 * gtk-sharp-beans TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=11004
 * gudev-sharp TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=10998
+* libappindicator TODO http://koji.fedoraproject.org/koji/packageinfo?packageID=16302
